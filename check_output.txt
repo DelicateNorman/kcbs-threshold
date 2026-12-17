@@ -1,0 +1,25 @@
+seven.py: exact frames and extensions
+7 [2, 2, 2, 2, 3] excess at least 875643996654056924897/42153063701995944335466 ratio > 503/500
+8 [3, 2, 3, 2, 3] excess at least 875643996654056924897/42153063701995944335466 ratio > 503/500
+9 [3, 3, 3, 3, 3] excess at least 875643996654056924897/42153063701995944335466 ratio > 503/500
+
+family.py: direct polynomials
+test vector (14, 17)
+EU (12, 15) (11, 18)
+UW (21, 23) (20, 26)
+EZ (25, 27) (26, 30)
+
+interpolate.py: integer interpolation and controls
+11 positive polynomials, degrees [24, 12, 23, 12, 23, 21, 40, 25, 50, 21, 40]
+two negative controls passed
+fixed example by unnormalized integer commutators passed
+
+six.py: spectral checks and wrong sign
+rank 2 302 pairs; positive and wrong sign detected [271 271]
+rank 1 302 pairs; positive and wrong sign detected [271 271]
+
+pivot.py: direct inverses
+36 exact inverse comparisons, 33 noncommuting
+
+controls.py: test strict checker
+two 7D positives (one complex), 17 negative checks
